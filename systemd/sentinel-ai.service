@@ -1,0 +1,24 @@
+[Unit]
+Description=SENTINEL AI local live security monitor
+After=graphical-session.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/sentinel-ai-live
+ExecStart=%h/sentinel-ai-live/bin/sentinel-live --data-dir=%h/.local/share/sentinel-ai monitor --poll 2 --window 60 --emit 10 --port 8765
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=%h/.local/share/sentinel-ai
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictRealtime=true
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">SENTINEL AI mark</title>
+  <desc id="desc">A shield containing a central monitoring eye and connected network nodes.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#79b5ff"/><stop offset="1" stop-color="#42d6a0"/></linearGradient>
+  </defs>
+  <path d="M64 7 108 24v34c0 29-18 49-44 63C38 107 20 87 20 58V24L64 7Z" fill="#101b30" stroke="url(#g)" stroke-width="5"/>
+  <path d="M34 62c9-13 19-19 30-19s21 6 30 19c-9 13-19 19-30 19S43 75 34 62Z" fill="none" stroke="#eaf3ff" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="64" cy="62" r="8" fill="url(#g)"/>
+  <path d="M64 21v13M35 29l9 10M93 29l-9 10" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+</svg>

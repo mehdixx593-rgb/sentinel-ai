@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local application state — NEVER commit live telemetry or model artifacts
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+models/
+data/
+logs/
+*.joblib
+*.pkl
+*.pickle
+*.log
+
+# Local secrets and editor files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+.idea/
+.vscode/
+
+# Release archives
+*.zip
+*.tar.gz
