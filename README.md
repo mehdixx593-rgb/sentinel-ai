@@ -236,6 +236,9 @@ Issues, design feedback, documentation improvements and tested pull requests are
 ## License
 
 MIT. See [LICENSE](LICENSE).
+screetshot
+<img width="1866" height="1726" alt="Screenshot From 2026-12-29 09-31-49" src="https://github.com/user-attachments/assets/5675c529-5624-42a3-ac86-d2d2637ecc48" />
+
 
 ## Public release materials
 
